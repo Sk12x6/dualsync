@@ -1,0 +1,6 @@
+spotipy
+pycaw
+pywin32
+winsdk
+pystray
+pillow
